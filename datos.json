@@ -77,6 +77,13 @@
     "ventas": 6
   },
   {
+    "nombre": "JOSE GUILLERMO TETITLA VALENZUELA",
+    "jefe": "ALAN UZIEL SALAZAR AGUILAR",
+    "tienda": "EXP ATT C CENTER 2",
+    "ingreso": "6/12/2026",
+    "ventas": 0
+  },
+  {
     "nombre": "CONTACT DIGITAL ZELBAN AI",
     "jefe": "GUILLERMO EDUARDO CASARES GUZMAN",
     "tienda": "EXP ATT C CENTER 2",
@@ -238,25 +245,11 @@
     "ventas": 8
   },
   {
-    "nombre": "MIGUEL ANGEL GONZALEZ CORTAZAR",
-    "jefe": "MELINA PICHON SEGUNDO",
-    "tienda": "EXP ATT C CENTER 2",
-    "ingreso": "2/8/2026",
-    "ventas": 2
-  },
-  {
     "nombre": "MARIA DE LOS ANGELES VALENCIA TOXQUI",
     "jefe": "MELINA PICHON SEGUNDO",
     "tienda": "EXP ATT C CENTER 2",
     "ingreso": "16/11/2026",
     "ventas": 1
-  },
-  {
-    "nombre": "BERENICE CABRERA MARTINEZ",
-    "jefe": "BLADIMIR LEON RODRIGUEZ",
-    "tienda": "EXP ATT C CENTER 2",
-    "ingreso": "4/10/2026",
-    "ventas": 6
   },
   {
     "nombre": "CESAR JAHACIEL ALONSO GARCIA",
@@ -273,11 +266,25 @@
     "ventas": 13
   },
   {
+    "nombre": "IRAN CARRASCO CORTES",
+    "jefe": "BLADIMIR LEON RODRIGUEZ",
+    "tienda": "EXP ATT C CENTER 2",
+    "ingreso": "3/5/2026",
+    "ventas": 0
+  },
+  {
     "nombre": "JESUS OZAIR RUIZ ORTIGOZA",
     "jefe": "BLADIMIR LEON RODRIGUEZ",
     "tienda": "EXP ATT C CENTER 2",
     "ingreso": "18/1/2026",
     "ventas": 4
+  },
+  {
+    "nombre": "PAUL MORAN SANCHEZ",
+    "jefe": "BLADIMIR LEON RODRIGUEZ",
+    "tienda": "EXP ATT C CENTER 2",
+    "ingreso": "6/12/2026",
+    "ventas": 0
   },
   {
     "nombre": "EDUARDO VERA MACEDO",
@@ -553,27 +560,6 @@
     "ventas": 1
   },
   {
-    "nombre": "BRUNO VELAZQUEZ GUTIERREZ",
-    "jefe": "Sin Jefe",
-    "tienda": "EXP ATT C CENTER JUAREZ 701",
-    "ingreso": "29/11/2026",
-    "ventas": 0
-  },
-  {
-    "nombre": "JORGE GUADALUPE BELLO GONZALEZ",
-    "jefe": "Sin Jefe",
-    "tienda": "EXP ATT C CENTER JUAREZ 701",
-    "ingreso": "29/11/2026",
-    "ventas": 0
-  },
-  {
-    "nombre": "AURORA ORDAZ CUELLAR",
-    "jefe": "Sin Jefe",
-    "tienda": "EXP ATT C CENTER JUAREZ 701",
-    "ingreso": "29/11/2026",
-    "ventas": 0
-  },
-  {
     "nombre": "HERMES DE JESUS LEYVA GARCIA",
     "jefe": "JORGE MIGUEL UREÑA ZARATE",
     "tienda": "EXP ATT C CENTER JUAREZ 701",
@@ -670,13 +656,6 @@
     "tienda": "EXP ATT C CENTER JUAREZ 701",
     "ingreso": "12/1/2025",
     "ventas": 15
-  },
-  {
-    "nombre": "NORWIN LOT ROJAS GARCIA",
-    "jefe": "ANGELES ROCIO LUIS BUSTAMANTE",
-    "tienda": "EXP ATT C CENTER JUAREZ 701",
-    "ingreso": "22/2/2026",
-    "ventas": 4
   },
   {
     "nombre": "SAUL DIONISIO RAMOS",
@@ -959,24 +938,10 @@
     "ventas": 3
   },
   {
-    "nombre": "JOHANA VALERIA BARRON ACOSTA",
+    "nombre": "AURORA ORDAZ CUELLAR",
     "jefe": "ADRIANA PEREZ QUIROZ",
     "tienda": "EXP ATT C CENTER JUAREZ 701",
-    "ingreso": "1/11/2026",
-    "ventas": 6
-  },
-  {
-    "nombre": "IVAN MONTIEL GONZALEZ",
-    "jefe": "ADRIANA PEREZ QUIROZ",
-    "tienda": "EXP ATT C CENTER JUAREZ 701",
-    "ingreso": "22/11/2026",
-    "ventas": 0
-  },
-  {
-    "nombre": "LUIS DANIEL MARTINEZ GOMEZ",
-    "jefe": "ADRIANA PEREZ QUIROZ",
-    "tienda": "EXP ATT C CENTER JUAREZ 701",
-    "ingreso": "22/11/2026",
+    "ingreso": "29/11/2026",
     "ventas": 0
   }
 ]
